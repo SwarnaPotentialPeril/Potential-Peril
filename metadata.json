@@ -1,0 +1,5 @@
+{
+  "name": "Potential Peril: Employee Verification Score",
+  "description": "A proof of concept web application to calculate an Employee Credit Score based on various verification processes and generate risk assessments.",
+  "requestFramePermissions": []
+}
